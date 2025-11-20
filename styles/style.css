@@ -1,0 +1,67 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .users-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    .user-card {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      padding: 16px 18px;
+      width: 260px;
+      box-sizing: border-box;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .user-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .user-id {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 4px;
+    }
+
+    .user-username {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .user-field {
+      margin: 4px 0;
+      font-size: 14px;
+    }
+
+    .user-field span.label {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .error {
+      color: #b00020;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .loading {
+      text-align: center;
+      font-size: 16px;
+      margin-top: 20px;
+    }
